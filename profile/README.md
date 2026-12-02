@@ -1,4 +1,4 @@
-# Abstrekkt (`ChaosClubCo`)
+ChaosClubCo
 
 Independent engineering studio and research workspace operated by [Abstrekkt LLC](https://abstrekkt.com) ([@Krosebrook](https://github.com/Krosebrook)). Construction over recovery. Built to hold up after launch day.
 
