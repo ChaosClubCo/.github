@@ -1,4 +1,4 @@
-# ChaosClubCo (Abstrekkt) default community health files
+# ChaosClubCo default community health files
 
 Public organization profile (`profile/README.md`) and governance defaults inherited across `ChaosClubCo/*` repositories that do not define local overrides.
 
