@@ -1,12 +1,14 @@
 # ChaosClubCo default community health files
 
-Public organization profile (`profile/README.md`) and governance defaults inherited across `ChaosClubCo/*` repositories that do not define local overrides.
+[![License: MIT](https://img.shields.io/badge/license-MIT-026BD2)](LICENSE)
+
+Public organization profile ([`profile/README.md`](profile/README.md)) and governance defaults inherited across `ChaosClubCo/*` repositories that do not define local overrides.
 
 ## Inherited files
 
 | File | Scope |
 | --- | --- |
-| [`profile/README.md`](profile/README.md) | Organization overview displayed on `github.com/ChaosClubCo` |
+| [`profile/README.md`](profile/README.md) | Organization overview displayed on [github.com/ChaosClubCo](https://github.com/ChaosClubCo) |
 | [`SECURITY.md`](SECURITY.md) | Coordinated private vulnerability reporting policy |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Checkpoint-driven pull request and verification expectations |
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Contributor Covenant v2.1 behavioral standards |
